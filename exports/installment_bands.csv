@@ -1,0 +1,6 @@
+band_order,installment_band,orders,pct_of_card_orders,avg_order_value
+1,1 (single payment),23161,32.12,100.40
+2,2-3,21812,30.25,134.81
+3,4-6,15529,21.53,181.62
+4,7-9,6243,8.66,267.88
+5,10+,5370,7.45,410.10

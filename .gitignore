@@ -1,0 +1,22 @@
+# Local tooling / editor config
+.claude/
+CLAUDE.md
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Raw source data (download from Kaggle, see README)
+data/raw/

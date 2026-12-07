@@ -1,0 +1,8 @@
+segment_order,segment,customers,pct_customers,revenue,pct_revenue,avg_revenue_per_customer,avg_recency_days
+1,Champions,1201,1.29,325157.75,2.46,270.74,89
+2,"Loyal, lapsing",1600,1.71,403251.00,3.05,252.03,320
+3,New high value,14480,15.51,3868560.29,29.26,267.17,92
+4,New low value,21659,23.20,1202348.50,9.09,55.51,90
+5,Cooling,18062,19.35,2345640.61,17.74,129.87,220
+6,At risk high value,13790,14.77,3817314.84,28.87,276.82,395
+7,Lost low value,22558,24.16,1257975.94,9.52,55.77,396
